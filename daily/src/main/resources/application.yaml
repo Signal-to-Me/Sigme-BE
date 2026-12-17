@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: daily
+
+server:
+  port: 8082
