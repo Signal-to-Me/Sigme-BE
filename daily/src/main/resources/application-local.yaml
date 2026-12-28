@@ -1,0 +1,13 @@
+# 로컬 API 개발 전용. 실제 회원 인증을 대신하지 않는다.
+server:
+  address: 127.0.0.1
+
+daily:
+  local-user-id: ${DAILY_LOCAL_USER_ID:00000000-0000-0000-0000-000000000001}
+  local-joined-date: ${DAILY_LOCAL_JOINED_DATE:2026-12-01}
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
